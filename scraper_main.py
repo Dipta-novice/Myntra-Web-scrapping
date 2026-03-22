@@ -14,7 +14,7 @@ LISTING_URL = f"{BASE_URL}{LISTING_PATH}?f=Categories%3ALipstick"
 MAX_PAGES = 5
 ROWS_PER_PAGE = 50
 DEFAULT_BREADCRUMB = "Home / Personal Care / Lipstick"
-OUTPUT_CSV = Path("myntra_lipstick.csv")
+OUTPUT_CSV = Path("myntra_lipstick2.csv")
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
